@@ -3,7 +3,6 @@
 English | [ภาษาไทย](README.th.md)
 
 [![CI](https://github.com/nuttakulsv/thai-address-api/actions/workflows/ci.yml/badge.svg)](https://github.com/nuttakulsv/thai-address-api/actions/workflows/ci.yml)
-[![npm](https://img.shields.io/npm/v/thai-address-api.svg)](https://www.npmjs.com/package/thai-address-api)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Every Thai province, district, sub-district and postcode, with a parser that turns a pasted address like `99/1ม.4ต.บางพลีใหน่อ.บางพลีจ.สมุทรปราการ10540` into clean, checked fields. Use it as an offline npm library or run it as a small HTTP API.
@@ -13,8 +12,8 @@ Every Thai province, district, sub-district and postcode, with a parser that tur
 **[Try it in your browser](https://nuttakulsv.github.io/thai-address-api/)**. The demo runs entirely in the page with the bundled library. There is no server behind it, so nothing you type leaves your device.
 
 ```bash
-npx thai-address-api            # API + demo page on http://localhost:3000
-npm install thai-address-api    # or use it as a library, no network needed
+npx github:nuttakulsv/thai-address-api            # API + demo page on http://localhost:3000
+npm install github:nuttakulsv/thai-address-api    # or use it as a library, no network needed
 ```
 
 ## What it looks like
@@ -74,7 +73,7 @@ This package does that part:
 ## Install
 
 ```bash
-npm install thai-address-api
+npm install github:nuttakulsv/thai-address-api
 ```
 
 Requires Node.js 20 or newer (tested on 20 and 22). The core uses no Node APIs, so it can also be bundled for browsers, Bun, Deno or Cloudflare Workers.
@@ -108,11 +107,11 @@ reverse  ต.พระสิงห์ อ.เมืองเชียงให�
 There is also a CLI for quick checks:
 
 ```text
-$ npx thai-address-api search "บางพลีใหน่" --limit 3
+$ npx github:nuttakulsv/thai-address-api search "บางพลีใหน่" --limit 3
 0.50  ต.บางพลีใหญ่ อ.บางพลี จ.สมุทรปราการ 10540  (Bang Phli Yai, Bang Phli, Samut Prakan 10540)
 0.40  ต.บางพลีน้อย อ.บางบ่อ จ.สมุทรปราการ 10560  (Bang Phli Noi, Bang Bo, Samut Prakan 10560)
 
-$ npx thai-address-api postcode 10540
+$ npx github:nuttakulsv/thai-address-api postcode 10540
 ต.บางแก้ว อ.บางพลี จ.สมุทรปราการ 10540
 ต.บางโฉลง อ.บางพลี จ.สมุทรปราการ 10540
 ...
@@ -132,7 +131,7 @@ The browser demo is the same page the server shows at `/`, built as static files
 
 ## HTTP API
 
-Start it with `npx thai-address-api`, Docker, or Cloudflare Workers (see [Running the server](#running-the-server)). The interactive reference is at `/docs` and the OpenAPI 3.1 document at `/openapi.json`.
+Start it with `npx github:nuttakulsv/thai-address-api`, Docker, or Cloudflare Workers (see [Running the server](#running-the-server)). The interactive reference is at `/docs` and the OpenAPI 3.1 document at `/openapi.json`.
 
 | Method | Path | Description |
 | --- | --- | --- |
