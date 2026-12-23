@@ -3,7 +3,6 @@
 [English](README.md) | ภาษาไทย
 
 [![CI](https://github.com/nuttakulsv/thai-address-api/actions/workflows/ci.yml/badge.svg)](https://github.com/nuttakulsv/thai-address-api/actions/workflows/ci.yml)
-[![npm](https://img.shields.io/npm/v/thai-address-api.svg)](https://www.npmjs.com/package/thai-address-api)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 ข้อมูลจังหวัด อำเภอ ตำบล และรหัสไปรษณีย์ครบทั้งประเทศ พร้อมตัวแยกที่อยู่ที่รับข้อความแบบ `99/1ม.4ต.บางพลีใหน่อ.บางพลีจ.สมุทรปราการ10540` แล้วคืนค่าเป็นช่อง ๆ ที่ตรวจกับฐานข้อมูลแล้ว ใช้เป็น npm library แบบ offline ก็ได้ หรือรันเป็น HTTP API ก็ได้
@@ -13,8 +12,8 @@
 **[ลองในเบราว์เซอร์](https://nuttakulsv.github.io/thai-address-api/)** หน้า demo นี้รันอยู่ในหน้าเว็บทั้งหมดด้วย library ที่ bundle ไว้ ไม่มีเซิร์ฟเวอร์อยู่เบื้องหลัง ที่อยู่ที่พิมพ์จึงไม่ถูกส่งออกจากเครื่อง
 
 ```bash
-npx thai-address-api            # เปิด API + หน้า demo ที่ http://localhost:3000
-npm install thai-address-api    # หรือใช้เป็น library ไม่ต้องต่อเน็ต
+npx github:nuttakulsv/thai-address-api            # เปิด API + หน้า demo ที่ http://localhost:3000
+npm install github:nuttakulsv/thai-address-api    # หรือใช้เป็น library ไม่ต้องต่อเน็ต
 ```
 
 ## หน้าตาการใช้งาน
@@ -74,7 +73,7 @@ curl -s -X POST localhost:3000/v1/parse -H 'content-type: application/json' \
 ## ติดตั้ง
 
 ```bash
-npm install thai-address-api
+npm install github:nuttakulsv/thai-address-api
 ```
 
 ต้องใช้ Node.js 20 ขึ้นไป (ทดสอบบน 20 และ 22 แล้ว) ส่วน core ไม่ได้เรียก API ของ Node เลย จึงเอาไป bundle ใช้บนเบราว์เซอร์ Bun Deno หรือ Cloudflare Workers ได้
@@ -108,11 +107,11 @@ reverse  ต.พระสิงห์ อ.เมืองเชียงให�
 มี CLI ไว้ลองเร็ว ๆ ด้วย:
 
 ```text
-$ npx thai-address-api search "บางพลีใหน่" --limit 3
+$ npx github:nuttakulsv/thai-address-api search "บางพลีใหน่" --limit 3
 0.50  ต.บางพลีใหญ่ อ.บางพลี จ.สมุทรปราการ 10540  (Bang Phli Yai, Bang Phli, Samut Prakan 10540)
 0.40  ต.บางพลีน้อย อ.บางบ่อ จ.สมุทรปราการ 10560  (Bang Phli Noi, Bang Bo, Samut Prakan 10560)
 
-$ npx thai-address-api postcode 10540
+$ npx github:nuttakulsv/thai-address-api postcode 10540
 ต.บางแก้ว อ.บางพลี จ.สมุทรปราการ 10540
 ต.บางโฉลง อ.บางพลี จ.สมุทรปราการ 10540
 ...
@@ -132,7 +131,7 @@ $ npx thai-address-api postcode 10540
 
 ## HTTP API
 
-เปิดด้วย `npx thai-address-api` หรือ Docker หรือ Cloudflare Workers ก็ได้ (ดูหัวข้อการรันเซิร์ฟเวอร์ด้านล่าง) เอกสารแบบลองกดได้อยู่ที่ `/docs` และ OpenAPI 3.1 อยู่ที่ `/openapi.json`
+เปิดด้วย `npx github:nuttakulsv/thai-address-api` หรือ Docker หรือ Cloudflare Workers ก็ได้ (ดูหัวข้อการรันเซิร์ฟเวอร์ด้านล่าง) เอกสารแบบลองกดได้อยู่ที่ `/docs` และ OpenAPI 3.1 อยู่ที่ `/openapi.json`
 
 | Method | Path | ใช้ทำอะไร |
 | --- | --- | --- |
